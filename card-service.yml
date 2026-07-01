@@ -1,6 +1,7 @@
 server:
   port: 8060
 
+Spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/carddb
     username: postgres

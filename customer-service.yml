@@ -2,3 +2,23 @@ server:
   port: 8081
 
 message: Hello Customer
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/credit_card_platform
+    username: root
+    password: root123
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
